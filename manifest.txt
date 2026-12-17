@@ -1,4 +1,5 @@
-version=17
-url=https://raw.githubusercontent.com/TongTong-Yu/tesla-dashboard-ota/main/tesla-dashboard-phase17-app.bin.b64
-sha256=c8f37e0f17d14920ebef43c532220112e32e87375ec61dd989ff4705cd2abcc6
-size=5109920
+version=18
+parts=8
+url=https://raw.githubusercontent.com/TongTong-Yu/tesla-dashboard-ota/main/fw18.b64
+sha256=01fc5ef27cfc348cec85123cd8ef3441443be4359b5ec93ea7e2ce4c06bba60f
+size=5110512
