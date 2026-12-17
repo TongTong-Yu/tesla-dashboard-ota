@@ -1,5 +1,5 @@
-version=18
+version=19
 parts=8
-url=https://raw.githubusercontent.com/TongTong-Yu/tesla-dashboard-ota/main/fw18.b64
-sha256=01fc5ef27cfc348cec85123cd8ef3441443be4359b5ec93ea7e2ce4c06bba60f
-size=5110512
+url=https://raw.githubusercontent.com/TongTong-Yu/tesla-dashboard-ota/main/fw19.b64
+sha256=c223c8da54e3feb06c418332db0111ac78e6db1d822c32db13387d744bd04e99
+size=5111440
